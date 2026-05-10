@@ -10,40 +10,45 @@ const VIDEOS = [
 ];
 
 const SONGS = [
-  { title: "Iris", artist: "", src: "/audio/iris.mpeg", emoji: "🌧️", color: ["#818cf8", "#c084fc"] },
-  { title: "blue", artist: "", src: "/audio/blue.mpeg", emoji: "🌙", color: ["#f472b6", "#fb7185"] },
-  { title: "love", artist: "", src: "audio/i_think_they_call_this_love.mpeg", emoji: "💗", color: ["#f9a8d4", "#fb923c"] },
-  { title: "found you", artist: "", src: "audio/until_i_found_you.mpeg", emoji: "✨", color: ["#a78bfa", "#f472b6"] },
+  { title: "Iris", artist: "moon", src: "/audio/iris.mpeg", emoji: "🌧️", color: ["#818cf8", "#c084fc"] },
+  { title: "Love", artist: "is", src: "/audio/i_think_they_call_this_love.mpeg", emoji: "🌙", color: ["#f472b6", "#fb7185"] },
+  { title: "Blue", artist: "beautiful", src: "/audio/blue.mpeg", emoji: "💗", color: ["#f9a8d4", "#fb923c"] },
+  { title: "Found You", artist: "isn't it", src: "/audio/until_i_found_you.mpeg", emoji: "✨", color: ["#a78bfa", "#f472b6"] },
 ];
 
 const GHAZAL_LINES = [
-  "mohabbat karne vaale kam na hoñge",
-  "tirī mahfil meñ lekin ham na hoñge",
+  "koī sham.a aur koī parvāna hogā",
+  "jahāñ meñ ishq kā afsāna hogā",
   "",
-  "maiñ aksar sochtā huuñ phuul kab tak",
-  "sharīk-e-girya-e-shabnam na hoñge",
+  "junūn-e-ishq se hai lutf-e-hastī",
+  "vo dīvāna hai jo farāzānā hogā",
   "",
-  "zarā der-āshnā chashm-e-karam hai",
-  "sitam hī ishq meñ paiham na hoñge",
+  "tire mastoñ kā ai kausar ke saaqī",
+  "vahī paimāñ vahī paimāna hogā",
   "",
-  "diloñ kī uljhaneñ baḌhtī raheñgī",
-  "agar kuchh mashvare bāham na hoñge",
+  "ḳharābāt-e-jahāñ vaqf-e-fanā hai",
+  "magar baaqī tirā mai-ḳhāna hogā",
   "",
-  "zamāne bhar ke ġham yā ik tirā ġham",
-  "ye ġham hogā to kitne ġham na hoñge",
+  "ravāñ haiñ kārvāñ jis kī taraf sab",
+  "yahī vo kūcha-e-jānāna hogā",
   "",
-  "kahūñ bedard kyuuñ ahl-e-jahāñ ko",
-  "vo mere haal se mahram na hoñge",
+  "vo dil hī kyā ki raqs-e-mauj jis kā",
+  "harīf-e-jumbish-e-dariyā na hogā",
   "",
-  "hamāre dil meñ sail-e-girya hogā",
-  "agar bā-dīda-e-pur-nam na hoñge",
+  "vabāl-e-dosh hai vo sar ki jis meñ",
+  "kisī ke ishq kā saudā na hogā",
   "",
-  "agar tū ittifāqan mil bhī jaa.e",
-  "tirī furqat ke sadme kam na hoñge",
+  "jise shahd-o-shakar kī aarzū hai",
+  "lab-e-noshīñ kā vo rasiyā na hogā",
   "",
-  "'hafīz' un se maiñ jitnā bad-gumāñ huuñ",
-  "vo mujh se us qadar barham na hoñge"
-  ,
+  "mohabbat ke haiñ rañgā-rañg nairañg",
+  "kahīñ afsūñ kahīñ afsāna hogā",
+  "",
+  "parastārī hai tīnat meñ bashar kī",
+  "jahāñ ka.aba nahīñ but-ḳhāna hogā",
+  "",
+  "payāmī se kisī ne kah diyā hai",
+  "ki 'nāzir' se koī parvāna hogā"
 ];
 
 const STORY_PARAS = [
@@ -51,7 +56,7 @@ const STORY_PARAS = [
   { icon: "✨", text: `She looked heavenly. There's no other word for it. Something in the air shifted the moment she appeared — like the stars leaned in a little closer. I wanted to talk to her, desperately, yet I stood there pretending I didn't.` },
   { icon: "💬", text: `Somehow, the universe was kind that night. We talked. And then we kept talking — the way you do when you forget that time exists. Somewhere in that conversation, I lost the silver ring I'd worn for three years. But I didn't notice. I didn't care. I was too busy being lost in something far more precious.` },
   { icon: "💍", text: `The next morning, I had somewhere to be — a wedding, a crowd, a day full of obligations. But all day long, I could only think of one thing: I wanted to see her again. So I left early. I drove back. Just for her.` },
-  { icon: "🌃", text: `We sat on a rooftop that second evening, under an open sky, talking until the world went quiet. When she finally left for Surat, she took something with her — a piece of a quietness I hadn't known I needed. (And yes — "Surat" means beauty. I thought of both every single day.)` },
+  { icon: "🌃", text: `We sat on a rooftop that second night, under an open sky, talking until the world went quiet. When she finally left for Surat, she took something with her — a piece of a quietness I hadn't known I needed. (And yes — "Surat" means beauty. I thought of both every single day.)` },
   { icon: "👁️", text: `Her eyes. Her voice. There is a peace in them I have never found anywhere else — not in any crowd, not in any prayer. Being near her felt like finally exhaling after years of holding your breath.` },
   { icon: "🌿", text: `She turned a reckless boy into something gentler. Without trying. Without asking. She simply existed — and somehow, that was enough to make me want to be better. More patient. More human.` },
   { icon: "💫", text: `Even if I became Ghajini and forgot the whole world — I would still remember her. Because she is not written in my memory. She is written in my soul. And when I look at her, I understand — for the first time — what Bhagwan Krishna must have felt when He looked at Radha Rani.` },
@@ -307,7 +312,7 @@ function VideoGallery() {
         tap to open curtain 🌸
       </p>
       <p style={{ textAlign: "center", color: "#9d174d", opacity: 0.48, fontStyle: "italic", marginBottom: "36px", fontSize: "13px", fontFamily: "'Playfair Display',serif" }}>
-        "memories in my heart"
+        "open doors to memories in my heart"
       </p>
       <div style={{
         display: "flex",
@@ -427,25 +432,37 @@ function OurStory({ pauseCardsRef }) {
   const sectionRef = useRef(null);
   const [playing, setPlaying] = useState(false);
 
-  // Auto-play when section scrolls into view (≥40% visible)
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          pauseCardsRef?.current?.();           // stop any song cards
-          audioRef.current?.play()
-            .then(() => setPlaying(true))
-            .catch(() => { });                   // browsers may block before interaction — silent fail
-        } else {
-          audioRef.current?.pause();
-          setPlaying(false);
-        }
-      },
-      { threshold: 0.4 }
-    );
-    if (sectionRef.current) observer.observe(sectionRef.current);
-    return () => observer.disconnect();
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    const handlePlay = () => setPlaying(true);
+    const handlePause = () => setPlaying(false);
+    const handleEnded = () => setPlaying(false);
+
+    audio.addEventListener("play", handlePlay);
+    audio.addEventListener("pause", handlePause);
+    audio.addEventListener("ended", handleEnded);
+
+    return () => {
+      audio.removeEventListener("play", handlePlay);
+      audio.removeEventListener("pause", handlePause);
+      audio.removeEventListener("ended", handleEnded);
+    };
   }, []);
+
+  const handlePlayClick = () => {
+    if (audioRef.current) {
+      if (playing) {
+        audioRef.current.pause();
+        setPlaying(false);
+      } else {
+        pauseCardsRef?.current?.();
+        audioRef.current.play().catch(() => { });
+        setPlaying(true);
+      }
+    }
+  };
 
   return (
     <section ref={sectionRef} style={{ padding: isMobile ? "60px 16px 80px" : "80px 24px 110px", position: "relative", zIndex: 1 }}>
@@ -456,13 +473,37 @@ function OurStory({ pauseCardsRef }) {
         fontFamily: "'Playfair Display',serif", textAlign: "center",
         fontSize: isMobile ? "28px" : "clamp(28px,5vw,46px)",
         color: "#9d174d", marginBottom: "8px",
-      }}> Things Changed🌙</h2>
+      }}>our story 🌙</h2>
       <p style={{ textAlign: "center", fontStyle: "italic", color: "#db2777", opacity: 0.55, marginBottom: "32px", fontSize: "14px" }}>
-        the night i met you
+        march 5 · midnight · a rooftop · and you
       </p>
 
-      {/* subtle now-playing pill — no button, just vibe */}
-      <div style={{ display: "flex", justifyContent: "center", marginBottom: "44px" }}>
+      {/* Play Button to Unlock Story */}
+      <div style={{ display: "flex", justifyContent: "center", marginBottom: "44px", flexDirection: "column", alignItems: "center", gap: "12px" }}>
+        <button
+          onClick={handlePlayClick}
+          style={{
+            padding: isMobile ? "12px 28px" : "14px 36px",
+            borderRadius: "30px",
+            border: "2px solid rgba(249,168,212,0.5)",
+            background: playing
+              ? "linear-gradient(145deg, #f472b6, #a78bfa)"
+              : "rgba(255,255,255,0.6)",
+            backdropFilter: "blur(16px)",
+            cursor: "pointer",
+            fontSize: isMobile ? "14px" : "16px",
+            color: playing ? "white" : "#9d174d",
+            fontWeight: "600",
+            fontFamily: "'Playfair Display',serif",
+            transition: "all 0.4s ease",
+            boxShadow: playing ? "0 8px 24px rgba(244,114,182,0.4)" : "0 4px 12px rgba(249,168,212,0.2)",
+            letterSpacing: "1px",
+          }}
+        >
+          {playing ? "⏸ PAUSE STORY" : "▶ PLAY TO UNLOCK STORY"}
+        </button>
+
+        {/* Now-playing pill */}
         <div style={{
           display: "flex", alignItems: "center", gap: "8px",
           padding: "10px 20px", borderRadius: "99px",
@@ -471,7 +512,8 @@ function OurStory({ pauseCardsRef }) {
           border: "1.5px solid rgba(249,168,212,0.35)",
           boxShadow: "0 4px 16px #f9a8d425",
           opacity: playing ? 1 : 0,
-          transition: "opacity 0.8s ease",
+          transition: "opacity 0.6s ease",
+          pointerEvents: playing ? "auto" : "none",
         }}>
           {/* animated bars */}
           <div style={{ display: "flex", gap: "3px", alignItems: "flex-end", height: "16px" }}>
@@ -489,45 +531,65 @@ function OurStory({ pauseCardsRef }) {
             The Night We Met · Lord Huron
           </span>
         </div>
-        <audio ref={audioRef} src="/audio/the_night_we_met.mpeg" loop />
+
+        <audio ref={audioRef} src="/audio/night.mp3" loop />
       </div>
 
-      {/* story card */}
-      <div style={{
-        maxWidth: "680px", margin: "0 auto",
-        background: "rgba(255,255,255,0.6)",
-        backdropFilter: "blur(24px)",
-        borderRadius: isMobile ? "24px" : "32px",
-        padding: isMobile ? "28px 20px" : "clamp(32px,6vw,60px)",
-        boxShadow: "0 16px 60px #f9a8d432",
-        border: "1.5px solid rgba(249,168,212,0.3)",
-        position: "relative",
-      }}>
+      {/* Story - Only visible when playing */}
+      {playing && (
         <div style={{
-          position: "absolute", top: "14px", left: "20px",
-          fontSize: "70px", lineHeight: 1, opacity: 0.12,
-          fontFamily: "'Playfair Display',serif", color: "#f9a8d4",
-          pointerEvents: "none",
-        }}>"</div>
+          maxWidth: "680px", margin: "0 auto",
+          background: "rgba(255,255,255,0.6)",
+          backdropFilter: "blur(24px)",
+          borderRadius: isMobile ? "24px" : "32px",
+          padding: isMobile ? "28px 20px" : "clamp(32px,6vw,60px)",
+          boxShadow: "0 16px 60px #f9a8d432",
+          border: "1.5px solid rgba(249,168,212,0.3)",
+          position: "relative",
+          animation: "fadeUp 0.8s ease both",
+        }}>
+          <div style={{
+            position: "absolute", top: "14px", left: "20px",
+            fontSize: "70px", lineHeight: 1, opacity: 0.12,
+            fontFamily: "'Playfair Display',serif", color: "#f9a8d4",
+            pointerEvents: "none",
+          }}>"</div>
 
-        {STORY_PARAS.map((p, i) => (
-          <div key={i} style={{ display: "flex", gap: "12px", marginBottom: "22px", alignItems: "flex-start" }}>
-            <span style={{ fontSize: isMobile ? "18px" : "20px", marginTop: "4px", flexShrink: 0 }}>{p.icon}</span>
-            <p style={{
-              lineHeight: 1.9, color: "#831843",
-              fontSize: isMobile ? "14px" : "clamp(14px,1.7vw,17px)",
-              fontStyle: "italic",
-            }}>{p.text}</p>
-          </div>
-        ))}
+          {STORY_PARAS.map((p, i) => (
+            <div key={i} style={{ display: "flex", gap: "12px", marginBottom: "22px", alignItems: "flex-start" }}>
+              <span style={{ fontSize: isMobile ? "18px" : "20px", marginTop: "4px", flexShrink: 0 }}>{p.icon}</span>
+              <p style={{
+                lineHeight: 1.9, color: "#831843",
+                fontSize: isMobile ? "14px" : "clamp(14px,1.7vw,17px)",
+                fontStyle: "italic",
+              }}>{p.text}</p>
+            </div>
+          ))}
 
-        <p style={{
-          marginTop: "28px", textAlign: "right",
-          fontFamily: "'Playfair Display',serif",
+          <p style={{
+            marginTop: "28px", textAlign: "right",
+            fontFamily: "'Playfair Display',serif",
+            fontSize: isMobile ? "16px" : "18px",
+            color: "#db2777", fontStyle: "italic",
+          }}>— forever yours, always ✦</p>
+        </div>
+      )}
+
+      {/* Message when not playing */}
+      {!playing && (
+        <div style={{
+          maxWidth: "680px", margin: "0 auto",
+          textAlign: "center",
+          padding: isMobile ? "40px 20px" : "60px 40px",
+          color: "#db2777",
+          opacity: 0.6,
+          fontStyle: "italic",
           fontSize: isMobile ? "16px" : "18px",
-          color: "#db2777", fontStyle: "italic",
-        }}>— forever yours, always ✦</p>
-      </div>
+          animation: "fadeUp 0.6s ease both",
+        }}>
+          🎵 Press play above to unlock the story 🎵
+        </div>
+      )}
     </section>
   );
 }
@@ -549,7 +611,7 @@ function GhazalSection() {
         color: "#7c3aed", marginBottom: "8px",
       }}> 🌹</h2>
       <p style={{ textAlign: "center", fontStyle: "italic", color: "#9d174d", opacity: 0.55, marginBottom: "32px", fontSize: "13px" }}>
-        a ghazal, written only for you
+        Tu Shama, Main Parwana
       </p>
       <div style={{
         maxWidth: "580px", margin: "0 auto",
@@ -704,7 +766,7 @@ export default function App() {
           color: "#7c3aed", marginBottom: "10px",
         }}>our songs 🎵</h2>
         <p style={{ textAlign: "center", color: "#9d174d", opacity: 0.55, fontStyle: "italic", marginBottom: "36px", fontSize: "13px" }}>
-          i wanna be next to you.
+          60 playlists strong — but these ones live closest to my heart
         </p>
         <SongCards pauseAllRef={pauseCardsRef} />
       </section>
