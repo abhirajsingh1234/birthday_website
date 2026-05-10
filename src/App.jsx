@@ -611,7 +611,7 @@ function GhazalSection() {
         color: "#7c3aed", marginBottom: "8px",
       }}> 🌹</h2>
       <p style={{ textAlign: "center", fontStyle: "italic", color: "#9d174d", opacity: 0.55, marginBottom: "32px", fontSize: "13px" }}>
-        Tu Shama, Main Parwana
+        Parwana kahe Shama se
       </p>
       <div style={{
         maxWidth: "580px", margin: "0 auto",
@@ -734,7 +734,7 @@ export default function App() {
           textShadow: "0 6px 48px #f9a8d472",
           animation: "fadeUp 1.2s ease both",
         }}>
-          Swiftie
+          Happiest Birthday
         </h1>
 
         <p style={{
@@ -745,7 +745,7 @@ export default function App() {
           zIndex: 2, textAlign: "center",
           animation: "fadeUp 1.5s ease both",
         }}>
-          cloud girl · music soul · my magic ✦
+          chaotic · music soul · Daydreamer ✦
         </p>
 
         <div style={{
