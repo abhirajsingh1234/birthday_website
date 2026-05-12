@@ -52,14 +52,14 @@ const GHAZAL_LINES = [
 ];
 
 const STORY_PARAS = [
-  { icon: "🌑", text: `It was the midnight of March 5th — the kind of night that holds its breath. I was there, trying my best to look indifferent, to be the nonchalant boy I'd convinced myself I was. And then I saw her.` },
-  { icon: "✨", text: `She looked heavenly. There's no other word for it. Something in the air shifted the moment she appeared — like the stars leaned in a little closer. I wanted to talk to her, desperately, yet I stood there pretending I didn't.` },
-  { icon: "💬", text: `Somehow, the universe was kind that night. We talked. And then we kept talking — the way you do when you forget that time exists. Somewhere in that conversation, I lost the silver ring I'd worn for three years. But I didn't notice. I didn't care. I was too busy being lost in something far more precious.` },
-  { icon: "💍", text: `The next morning, I had somewhere to be — a wedding, a crowd, a day full of obligations. But all day long, I could only think of one thing: I wanted to see her again. So I left early. I drove back. Just for her.` },
-  { icon: "🌃", text: `We sat on a rooftop that second night, under an open sky, talking until the world went quiet. When she finally left for Surat, she took something with her — a piece of a quietness I hadn't known I needed. (And yes — "Surat" means beauty. I thought of both every single day.)` },
-  { icon: "👁️", text: `Her eyes. Her voice. There is a peace in them I have never found anywhere else — not in any crowd, not in any prayer. Being near her felt like finally exhaling after years of holding your breath.` },
-  { icon: "🌿", text: `She turned a reckless boy into something gentler. Without trying. Without asking. She simply existed — and somehow, that was enough to make me want to be better. More patient. More human.` },
-  { icon: "💫", text: `Even if I became Ghajini and forgot the whole world — I would still remember her. Because she is not written in my memory. She is written in my soul. And when I look at her, I understand — for the first time — what Bhagwan Krishna must have felt when He looked at Radha Rani.` },
+  { icon: "🌑", text: `write your story here` },
+  { icon: "✨", text: `...` },
+  { icon: "💬", text: `...` },
+  { icon: "💍", text: `...` },
+  { icon: "🌃", text: `...` },
+  { icon: "👁️", text: `...` },
+  { icon: "🌿", text: `...` },
+  { icon: "💫", text: `.` },
 ];
 
 // ─────────────────────────────────────────────
@@ -721,7 +721,7 @@ export default function App() {
           color: "#db2777", letterSpacing: "6px", textTransform: "uppercase",
           opacity: 0.58, zIndex: 2, marginBottom: "8px",
           animation: "fadeUp 1s ease both",
-        }}>✦ swiftie ✦</p>
+        }}>✦ name ✦</p>
 
         <h1 style={{
           fontFamily: "'Playfair Display',serif",
@@ -764,7 +764,7 @@ export default function App() {
           fontFamily: "'Playfair Display',serif", textAlign: "center",
           fontSize: isMobile ? "26px" : "clamp(28px,5vw,46px)",
           color: "#7c3aed", marginBottom: "10px",
-        }}>our songs 🎵</h2>
+        }}> songs  that reminds me of you🎵</h2>
         <p style={{ textAlign: "center", color: "#9d174d", opacity: 0.55, fontStyle: "italic", marginBottom: "36px", fontSize: "13px" }}>
           60 playlists strong — but these ones live closest to my heart
         </p>
