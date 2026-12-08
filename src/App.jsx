@@ -42,22 +42,17 @@ const SONGS = [
 
 // Nida Fazli — "Ab Khushi Hai Na Koi Dard Rulane Wala"
 const GHAZAL_LINES = [
-  "ab ḳhushī hai na koī dard rulāne vaalā",
-  "ham ne apnā liyā har rañg zamāne vaalā",
+  "Chhoti chhoti baaton pe tera muskurana achha lagta hai,",
+  "Bina kahe har baat ko tera samajh jaana achha lagta hai.",
   "",
-  "us ko ruḳhsat to kiyā thā mujhe ma.alūm na thā",
-  "saarā ghar le gayā ghar chhoḌ ke jaane vaalā",
+  "Kabhi ladna, kabhi manana, aur phir wahi purani hansi,",
+  "Tere saath bitaya har ek zamana achha lagta hai.",
   "",
-  "ek be-chehra sī ummīd hai chehra chehra",
-  "jis taraf dekhiye aane ko hai aane vaalā",
+  "Zindagi ki bhaag-daud mein jab bhi thakan si hoti hai,",
+  "Tere paas baith kar thoda sukoon paana achha lagta hai.",
   "",
-  "duur ke chāñd ko DhūñDo na kisī āñchal meñ",
-  "ye ujālā nahīñ āñgan meñ samāne vaalā",
-  "",
-  "ik musāfir ke safar jaisī hai sab kī duniyā",
-  "koī jaldī meñ koī der se jaane vaalā",
-  "",
-  "— Nida Fazli",
+  "Hamesha khush rahe tu, bas itni si dua hai meri,",
+  "Tera yun hi har pal saath nibhana achha lagta hai.",
 ];
 
 // Understated, indirect emotional reflection
