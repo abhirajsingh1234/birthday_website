@@ -83,7 +83,7 @@ const STORY_PARAS = [
   },
   {
     icon: "🎂",
-    text: `Four days into a whole new chapter, and today is your birthday. I'm not great at big speeches, Dimple, so this page will have to do: Happy Birthday. Hope the new place treats you half as well as you deserve.`,
+    text: `Four days into a whole new chapter, and today is your birthday. I'm not great at big speeches, Dimple di, so this page will have to do: Happy Birthday. Hope the new place treats you half as well as you deserve.`,
   },
 ];
 
