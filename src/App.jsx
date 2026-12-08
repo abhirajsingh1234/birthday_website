@@ -690,7 +690,7 @@ function OurStory({ pauseCardsRef }) {
               letterSpacing: "0.5px",
             }}
           >
-            The Night We Met · Lord Huron
+            from quite one..
           </span>
         </div>
 
