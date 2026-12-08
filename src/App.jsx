@@ -694,7 +694,7 @@ function OurStory({ pauseCardsRef }) {
           </span>
         </div>
 
-        <audio ref={audioRef} src="/audio/night.mp3" loop />
+        <audio ref={audioRef} src="/audio/i_think_they_call_this_love.mpeg" loop />
       </div>
 
       {/* Story - Only visible when playing */}
